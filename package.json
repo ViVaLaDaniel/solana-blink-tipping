@@ -1,0 +1,17 @@
+{
+  "name": "solana-blink-tipping",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "15.0.0",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "@solana/web3.js": "^1.91.0",
+    "@solana/actions": "^1.0.0"
+  }
+}
